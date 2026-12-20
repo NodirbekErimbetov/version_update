@@ -1,6 +1,6 @@
 {
-  "version":1.0.28,
-  "forceUpdate": false,
+  "version":1.0.29,
+  "forceUpdate": true,
   "title": "Ilovani yangilanish kerak",
-  "message": "Yangilanishni sinab ko'ring statistikani saqlashdagi kamchiliklar to'g'irlandi!"
+  "message": "Yangilanishni sinab ko'ring yangi savollar rasmlaridagi xatoliklar to'g'rilandi!"
 }
